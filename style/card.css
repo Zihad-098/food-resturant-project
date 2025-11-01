@@ -1,0 +1,81 @@
+#card-box {
+    width: 775px;
+    margin: 100px auto;
+}
+
+/* .container {
+    display: flex;
+    justify-content: space-between;
+} */
+
+#card-box .title {
+    color: rgba(16, 16, 16, 1);
+
+    font-family: Work Sans;
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 14px;
+    letter-spacing: 0%;
+    text-align: center;
+    opacity: 0.6;
+}
+
+#card-box .subtitle {
+    color: rgba(16, 16, 16, 1);
+
+    font-family: Work Sans;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    letter-spacing: 0%;
+    text-align: center;
+    
+}
+
+.card-container{
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.card {
+    max-width: 190px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 17px;
+}
+
+.card .image-box {
+    width: 190px;
+}
+
+.card .image-box img {
+    width: 100%;
+}
+
+.card .shop {
+    color: rgba(16, 16, 16, 1);
+    font-family: Work Sans;
+    padding: 5.5px 14px 5.5px 14px;
+    border-radius: 8px;
+    background: rgba(82, 195, 3, 0.15);
+}
+
+.btn {
+    color: rgba(255, 255, 255, 1);
+
+    font-family: Work Sans;
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 40%;
+    letter-spacing: 0%;
+    text-align: center;
+    border-radius: 8px;
+    padding: 9px 14px 9px 14px;
+    background: rgba(82, 195, 3, 1);
+    cursor: pointer;
+}
